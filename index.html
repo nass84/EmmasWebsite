@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EOB Counselling | Emma O'Brien — Integrative Counsellor</title>
+  <meta name="description" content="EOB Counselling with Emma O'Brien, Accredited Member of the NCPS. A safe, confidential space to explore who you are, overcome challenges and become who you want to be. Online, telephone and face-to-face." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== Reusable SVG symbols ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="wingGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6aa8f5" /><stop offset="45%" stop-color="#2f6fd6" /><stop offset="100%" stop-color="#13357e" />
+      </linearGradient>
+      <radialGradient id="stoneGrad" cx="40%" cy="35%" r="75%">
+        <stop offset="0%" stop-color="#e7e9ec" /><stop offset="60%" stop-color="#c2c7cd" /><stop offset="100%" stop-color="#9aa1aa" />
+      </radialGradient>
+
+      <symbol id="butterfly" viewBox="-60 -55 120 110">
+        <g>
+          <g id="wingset">
+            <path d="M2,-6 C 18,-50 60,-52 54,-18 C 51,-2 24,2 8,-2 Z" fill="url(#wingGrad)" stroke="#0e2a5e" stroke-width="2"/>
+            <path d="M3,4 C 16,32 46,38 44,14 C 43,2 22,2 9,2 Z" fill="url(#wingGrad)" stroke="#0e2a5e" stroke-width="2"/>
+            <circle cx="42" cy="-30" r="3" fill="#eaf2ff"/><circle cx="49" cy="-20" r="2.4" fill="#eaf2ff"/><circle cx="36" cy="22" r="2.4" fill="#eaf2ff"/>
+          </g>
+          <use href="#wingset" transform="scale(-1,1)"/>
+        </g>
+        <ellipse cx="0" cy="0" rx="3.4" ry="22" fill="#0e2a5e"/>
+        <path d="M-1,-20 C -9,-34 -16,-40 -22,-44" stroke="#0e2a5e" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M1,-20 C 9,-34 16,-40 22,-44" stroke="#0e2a5e" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="-22" cy="-44" r="2.4" fill="#0e2a5e"/><circle cx="22" cy="-44" r="2.4" fill="#0e2a5e"/>
+      </symbol>
+
+      <symbol id="branch" viewBox="0 0 120 320" fill="currentColor">
+        <path d="M58 320 C 54 240 56 170 64 96 C 67 66 72 38 80 8" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".7"/>
+        <g opacity=".85">
+          <path d="M62 250 C 40 240 28 218 30 196 C 52 200 66 220 62 250 Z"/><path d="M64 250 C 86 236 98 214 96 192 C 74 198 60 220 64 250 Z"/>
+          <path d="M66 186 C 44 178 33 156 36 134 C 57 140 70 160 66 186 Z"/><path d="M68 186 C 90 172 100 150 98 128 C 77 136 64 158 68 186 Z"/>
+          <path d="M72 122 C 52 114 42 94 46 74 C 65 80 76 98 72 122 Z"/><path d="M74 122 C 94 108 102 88 100 68 C 80 76 70 96 74 122 Z"/>
+          <path d="M80 62 C 64 56 56 40 60 24 C 75 30 84 44 80 62 Z"/>
+        </g>
+      </symbol>
+
+      <symbol id="ic-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9h18M8 2.5v4M16 2.5v4M7.5 13h2M11 13h2M14.5 13h2M7.5 16.5h2M11 16.5h2"/></symbol>
+      <symbol id="ic-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 11c-1.2-3-4-4.2-7-4 .2 3 1.8 5.6 5 6 .8.1 1.4-.4 2-2z"/><path d="M12 9c1-2.6 3.6-3.7 6.2-3.5-.2 2.6-1.6 4.9-4.4 5.3-.7.1-1.3-.3-1.8-1.8z"/></symbol>
+      <symbol id="ic-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></symbol>
+      <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7 3v5c0 4.6-3 8.4-7 9.5-4-1.1-7-4.9-7-9.5v-5z"/><path d="M12 8.5v4M10 10.5h4M10.6 9.1l2.8 2.8M13.4 9.1l-2.8 2.8"/></symbol>
+      <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9-9c-1.2-2.8.6-5.8 3.5-5.8 1.9 0 3.1 1.1 3.5 2.2.4-1.1 1.6-2.2 3.5-2.2 2.9 0 4.7 3 3.5 5.8-2 4.6-9 9-9 9z"/></symbol>
+      <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+      <symbol id="ic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></symbol>
+      <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+      <symbol id="ic-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></symbol>
+      <symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15 0 18M12 3c-2.5 2.5-2.5 15 0 18"/></symbol>
+      <symbol id="ic-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+      <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></symbol>
+      <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4-4.5 7-7.8 7-11a7 7 0 0 0-14 0c0 3.2 3 6.5 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="ic-lifebuoy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M5 5l4.4 4.4M14.6 14.6L19 19M19 5l-4.4 4.4M9.4 14.6L5 19"/></symbol>
+      <symbol id="ic-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-1 5 3 3 0 0 0 1 5 3 3 0 0 0 3 2c0-5 0-13 0-15a2 2 0 0 0-3 0M15 4a3 3 0 0 1 3 3 3 3 0 0 1 1 5 3 3 0 0 1-1 5 3 3 0 0 1-3 2"/></symbol>
+      <symbol id="ic-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+      <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></symbol>
+      <symbol id="ic-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M5 13a7 7 0 0 0 14 0M5 13H3m16 0h2"/></symbol>
+      <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2 2 0 0 1 6 3h6v16H6a2 2 0 0 0-2 1.5zM12 3h6a2 2 0 0 1 0 16h-6"/></symbol>
+      <symbol id="ic-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 5.5a3 3 0 0 1 0 5.8M16.5 19a5.5 5.5 0 0 0-1.8-3.9"/></symbol>
+      <symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+      <symbol id="ic-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.6v8z"/></symbol>
+      <symbol id="ic-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></symbol>
+    </defs>
+  </svg>
+
+  <header>
+    <a class="brand" href="index.html">
+      <img class="logo-mark" src="Pictures/LogoClear.png" alt="EOB Counselling logo" width="976" height="976">
+      <div>
+        <h1>EOB COUNSELLING</h1>
+        <p>Explore &bull; Overcome &bull; Become</p>
+      </div>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-toggle" aria-label="Menu">☰</label>
+
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a class="button" href="contact.html"><span class="desktop-text">Contact Me</span><span class="mobile-text">Contact</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h2>
+          <span class="line"><span class="initial">E</span>xplore who you are.</span>
+          <span class="line"><span class="initial">O</span>vercome challenges.</span>
+          <span class="line"><span class="initial">B</span>ecome who you want to be.</span>
+        </h2>
+        <div class="underline"></div>
+        <p>A safe, confidential and professional space to explore who you are and what you&rsquo;re experiencing, overcome challenges and become who you want to be.</p>
+        <div class="hero-actions">
+          <a class="button" href="contact.html">Book a session</a>
+          <a class="text-link" href="about.html">Learn more <svg><use href="#ic-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <picture>
+          <source media="(max-width: 960px)" srcset="Pictures/butterflyMobile.png">
+          <img src="Pictures/ButterflyBig.png" alt="Blue butterfly resting on a smooth stone" width="976" height="976">
+        </picture>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="section-title">Ways to work together</div>
+      <div class="ways-grid">
+        <article class="way">
+          <div class="icon"><svg><use href="#ic-calendar"/></svg></div>
+          <h3>Fixed</h3>
+          <p>Ongoing weekly or fortnightly sessions to support you.</p>
+        </article>
+        <article class="way">
+          <div class="icon"><svg><use href="#ic-leaf"/></svg></div>
+          <h3>Flexible</h3>
+          <p>Sessions at a pace that works for you, when you need extra support.</p>
+        </article>
+        <article class="way">
+          <div class="icon"><svg><use href="#ic-person"/></svg></div>
+          <h3>One-off</h3>
+          <p>A focused single session for support and clarity when you need it.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <img class="botanical fern fern-large" src="Pictures/fern.png" alt="" width="1000" height="2000">
+      <div class="split wrap" style="position:relative;z-index:1">
+        <div>
+          <p class="eyebrow">Welcome to</p>
+          <h2 class="display">EOB Counselling</h2>
+          <p class="prose">I offer integrative psychotherapeutic counselling tailored to you as an individual. Using a blend of therapeutic approaches, I support you to explore your experiences, understand yourself more deeply and create meaningful change.</p>
+          <p style="margin-top:24px"><a class="button" href="about.html">About me</a></p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-row">
+            <div class="line-icon"><svg><use href="#ic-shield"/></svg></div>
+            <div><h3>Safe &amp; confidential</h3><p>Your privacy and comfort are always a priority.</p></div>
+          </div>
+          <div class="info-row">
+            <div class="line-icon"><svg><use href="#ic-heart"/></svg></div>
+            <div><h3>Integrative approach</h3><p>Drawing on a range of evidence-based therapies to suit you.</p></div>
+          </div>
+          <div class="info-row">
+            <div class="line-icon"><svg><use href="#ic-leaf"/></svg></div>
+            <div><h3>Person-centred</h3><p>Empathetic, non-judgmental and focused on you.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialisms -->
+    <section class="section tight" style="text-align:center">
+      <p class="eyebrow">Areas of special interest</p>
+      <h2 class="display" style="text-align:center">Specialist support</h2>
+      <ul class="chips" style="justify-content:center;max-width:640px;margin:18px auto 0">
+        <li>Bereavement</li>
+        <li>Panic</li>
+        <li>Trauma</li>
+        <li>Identity</li>
+        <li>Neurodivergence</li>
+      </ul>
+      <p style="margin-top:28px"><a class="text-link" href="services.html" style="justify-content:center">See all the areas I help with <svg><use href="#ic-arrow"/></svg></a></p>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section alt">
+      <div class="section-title">Kind words</div>
+      <div class="t-grid">
+        <figure class="quote">
+          <span class="mark">&ldquo;</span>
+          <p>I would highly recommend Emma O&rsquo;Brien. Not only is she a professional and competent therapist, but her warmth and kindness and down-to-earth nature make her someone I would recommend to adults and adolescents, particularly those who might be nervous about having therapy. Her particular competence in bereavement and working with neurodivergent issues are exceptional.</p>
+          <figcaption class="who">&mdash; Sam</figcaption>
+        </figure>
+        <figure class="quote">
+          <span class="mark">&ldquo;</span>
+          <p>Emma is extremely empathetic &amp; warm. She&rsquo;s great at helping you to find your own answers. I benefited greatly from my counselling sessions with her &amp; would absolutely recommend.</p>
+          <figcaption class="who">&mdash; Natalie</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cta">
+      <img class="botanical fern fern-small" src="Pictures/fern.png" alt="" width="1000" height="2000">
+      <div class="cta-copy">
+        <p class="script">Let&rsquo;s take the next step together.</p>
+        <div class="strap">Explore &bull; Overcome &bull; Become</div>
+      </div>
+      <div class="cta-action">
+        <a class="button" href="contact.html">Book a session</a>
+        <p>Online, telephone and face-to-face sessions available</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="logo-mark" src="Pictures/LogoClear.png" alt="EOB Counselling logo" width="976" height="976">
+        <h3>EOB Counselling</h3>
+        <p>Explore &bull; Overcome &bull; Become</p>
+        <p>Integrative Psychotherapeutic Counselling</p>
+        <p class="reg-line">Emma O&rsquo;Brien &mdash; Accredited Member of the NCPS</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg><use href="#ic-facebook"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg><use href="#ic-instagram"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#how">How it works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="contact-list">
+          <li><svg><use href="#ic-mail"/></svg> [email — information needed from Emma here]</li>
+          <li><svg><use href="#ic-phone"/></svg> [phone number — information needed from Emma here]</li>
+          <li><svg><use href="#ic-pin"/></svg> [face-to-face location/area — information needed from Emma here]</li>
+          <li><svg><use href="#ic-video"/></svg> Online &amp; telephone sessions available</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="privacy.html#terms">Terms &amp; Conditions</a></li>
+          <li><a href="privacy.html#cookies">Cookies Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>&copy; 2026 EOB Counselling. All rights reserved.</span>
+      <span>If you are in crisis, call Samaritans on <strong style="color:#fff">116 123</strong> or <strong style="color:#fff">999</strong> in an emergency.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Fit each hero heading line to fill the width of the text column.
+    (function () {
+      var copy = document.querySelector('.hero-copy');
+      if (!copy) return;
+      var lines = copy.querySelectorAll('h2 .line');
+      var MAX = 92, MIN = 26;
+      function fit() {
+        var w = copy.clientWidth;
+        var maxScroll = 0;
+        lines.forEach(function (line) {
+          line.style.fontSize = '100px';
+          if (line.scrollWidth > maxScroll) maxScroll = line.scrollWidth;
+        });
+        // one uniform size, sized so the longest line fits the column width
+        var size = Math.max(MIN, Math.min(MAX, 100 * (w / maxScroll) * 0.99));
+        lines.forEach(function (line) { line.style.fontSize = size + 'px'; });
+      }
+      fit();
+      window.addEventListener('resize', fit);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      window.addEventListener('load', fit);
+    })();
+  </script>
+</body>
+</html>
