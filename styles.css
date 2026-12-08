@@ -71,7 +71,7 @@ img.logo-mark { object-fit: contain; }
 .logo-mark .letters span { font-size: 30px; display: block; letter-spacing: 1px; transform: translateX(6px); }
 .logo-mark .fly { position: absolute; top: -8px; left: -10px; width: 34px; height: 34px; }
 
-.brand h1 { margin: 0; font-size: 24px; letter-spacing: 3px; font-weight: 600; color: var(--navy); }
+.brand h1, .brand .brand-name { margin: 0; font-size: 24px; letter-spacing: 3px; font-weight: 600; color: var(--navy); }
 .brand p { margin: 3px 0 0; color: var(--blue); letter-spacing: 3px; font-size: 11px; font-weight: 600; text-transform: uppercase; white-space: nowrap; overflow-wrap: normal; }
 
 nav {
@@ -509,7 +509,7 @@ footer ul a:hover { color: #fff; }
   header { flex-direction: row; align-items: center; justify-content: space-between; gap: 10px; position: relative; }
   .brand { width: auto; flex: 1 1 auto; gap: 8px; }
   .logo-mark { display: none; }
-  .brand h1 { font-size: 18px; letter-spacing: 1.5px; }
+  .brand h1, .brand .brand-name { font-size: 18px; letter-spacing: 1.5px; }
   .brand p { font-size: 9px; letter-spacing: .8px; line-height: 1.1; }
   .nav-toggle { display: inline-flex; position: static; order: -1; align-self: center; margin: 0; z-index: 60; padding: 0; }
   nav { display: none; position: absolute; top: 100%; right: 6vw; left: 6vw; background: #fff; border-radius: 24px; box-shadow: 0 22px 42px rgba(8, 42, 94, .12); padding: 14px; flex-direction: column; gap: 6px; margin-top: -8px; }
@@ -553,12 +553,12 @@ footer ul a:hover { color: #fff; }
 @media (max-width: 620px) {
   .hero-art { max-width: 260px; }
   .logo-mark { width: 58px; height: 58px; }
-  .brand h1 { font-size: 16px; }
+  .brand h1, .brand .brand-name { font-size: 16px; }
   .brand p { font-size: 8px; letter-spacing: 0.8px; }
 }
 @media (max-width: 620px) {
   .issues { grid-template-columns: 1fr; }
-  .brand h1 { font-size: 20px; }
+  .brand h1, .brand .brand-name { font-size: 20px; }
 }
 
 @media (min-width: 960px) {
@@ -571,3 +571,5 @@ footer ul a:hover { color: #fff; }
 .rate-list li:last-child { border-bottom: 0; }
 .rate-list b { color: var(--navy); font-weight: 700; }
 @media (max-width: 359px) { .rate-list li { white-space: normal; } }
+.brand .brand-name { line-height: 1.65; }
+#urgent, #enquiry, #how, .legal h2 { scroll-margin-top: 110px; }
