@@ -74,10 +74,12 @@
           <p class="eyebrow">Ways to reach me</p>
           <h2 class="display">I&rsquo;d love to hear from you</h2>
 
-          <!-- Enquiry form.
-               To make this send to Emma, set the form `action` to a form service such as Formspree/Getform/Web3Forms,
-               or wire it to her email backend. Placeholder action below: -->
-          <form class="enquiry" action="[form endpoint — information needed: e.g. Formspree URL]" method="POST">
+          <!-- Enquiry form: sent to hello@eobcounselling.co.uk via FormSubmit (formsubmit.co).
+               The first submission triggers a one-time activation email to that address. -->
+          <form class="enquiry" id="enquiry" action="https://formsubmit.co/hello@eobcounselling.co.uk" method="POST">
+            <input type="hidden" name="_subject" value="New enquiry from the EOB Counselling website">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="field">
               <label for="name">Your name</label>
               <input type="text" id="name" name="name" autocomplete="name" required>
@@ -96,7 +98,16 @@
                 <option>Online</option>
                 <option>Telephone</option>
                 <option>Face-to-face</option>
-                <option>Not sure yet</option>
+                <option>Unsure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="arrangement">Preferred counselling arrangement</label>
+              <select id="arrangement" name="arrangement">
+                <option>Fixed</option>
+                <option>Flexible</option>
+                <option>Single Session Counselling</option>
+                <option>Unsure</option>
               </select>
             </div>
             <div class="field">
@@ -116,28 +127,29 @@
           <ul class="contact-list2">
             <li>
               <span class="ci"><svg><use href="#ic-mail"/></svg></span>
-              <div><h3>Email</h3><p class="placeholder">[email address — information needed from Emma here]</p></div>
-            </li>
-            <li>
-              <span class="ci"><svg><use href="#ic-phone"/></svg></span>
-              <div><h3>Phone</h3><p class="placeholder">[phone number — information needed from Emma here]</p></div>
+              <div><h3>Email</h3><p><a href="mailto:hello@eobcounselling.co.uk">hello@eobcounselling.co.uk</a></p></div>
             </li>
             <li>
               <span class="ci"><svg><use href="#ic-pin"/></svg></span>
-              <div><h3>Face-to-face</h3><p class="placeholder">[location/area — information needed from Emma here]</p></div>
+              <div><h3>Face-to-face</h3><p>South Birmingham. Full location details will be provided privately when arranging your appointment.</p></div>
             </li>
             <li>
               <span class="ci"><svg><use href="#ic-video"/></svg></span>
-              <div><h3>Online &amp; telephone</h3><p>Available wherever you are</p></div>
+              <div><h3>Online &amp; telephone</h3><p>Online counselling via Zoom and telephone counselling available.</p></div>
             </li>
             <li>
               <span class="ci"><svg><use href="#ic-clock"/></svg></span>
-              <div><h3>Availability</h3><p class="placeholder">[working hours — likely evenings &amp; weekends to begin with; confirm with Emma]</p></div>
+              <div><h3>Availability</h3><p>Evenings and weekends. Please contact me to discuss specific times and availability.</p></div>
             </li>
           </ul>
-          <div class="socials" style="margin-top:6px">
-            <a href="#" aria-label="Facebook" style="border-color:var(--wash);color:var(--navy)"><svg><use href="#ic-facebook"/></svg></a>
-            <a href="#" aria-label="Instagram" style="border-color:var(--wash);color:var(--navy)"><svg><use href="#ic-instagram"/></svg></a>
+          <div class="q-card">
+            <h3>Rates</h3>
+            <ul class="ticklist">
+              <li><svg><use href="#ic-check"/></svg><span>50-minute counselling session &ndash; &pound;65</span></li>
+              <li><svg><use href="#ic-check"/></svg><span>50-minute student session &ndash; &pound;55</span></li>
+              <li><svg><use href="#ic-check"/></svg><span>90-minute Single Session Counselling &ndash; &pound;90</span></li>
+            </ul>
+            <p style="margin:16px 0 0;color:var(--muted);font-size:15px">For further information, please visit my <a href="services.html">Services page</a>.</p>
           </div>
         </div>
       </div>
@@ -162,7 +174,7 @@
         <div class="strap">Explore &bull; Overcome &bull; Become</div>
       </div>
       <div class="cta-action">
-        <a class="button" href="#">Book a session</a>
+        <a class="button" href="#enquiry">Book a session</a>
         <p>Online, telephone and face-to-face sessions available</p>
       </div>
     </section>
@@ -175,11 +187,8 @@
         <h3>EOB Counselling</h3>
         <p>Explore &bull; Overcome &bull; Become</p>
         <p>Integrative Psychotherapeutic Counselling</p>
-        <p class="reg-line">Emma O&rsquo;Brien &mdash; Accredited Member of the NCPS</p>
-        <div class="socials">
-          <a href="#" aria-label="Facebook"><svg><use href="#ic-facebook"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg><use href="#ic-instagram"/></svg></a>
-        </div>
+        <p class="reg-line">Member of the British Association for Counselling and Psychotherapy (BACP)<br>BACP membership number: 00989641</p>
+        <!-- Social media links: add Facebook / Instagram URLs here once Emma provides them -->
       </div>
       <div>
         <h3>Quick links</h3>
@@ -188,10 +197,9 @@
       <div>
         <h3>Contact</h3>
         <ul class="contact-list">
-          <li><svg><use href="#ic-mail"/></svg> [email — information needed from Emma here]</li>
-          <li><svg><use href="#ic-phone"/></svg> [phone number — information needed from Emma here]</li>
-          <li><svg><use href="#ic-pin"/></svg> [face-to-face location/area — information needed from Emma here]</li>
-          <li><svg><use href="#ic-video"/></svg> Online &amp; telephone sessions available</li>
+          <li><svg><use href="#ic-mail"/></svg> <a href="mailto:hello@eobcounselling.co.uk">hello@eobcounselling.co.uk</a></li>
+          <li><svg><use href="#ic-pin"/></svg> South Birmingham</li>
+          <li><svg><use href="#ic-video"/></svg> Online and telephone sessions available</li>
         </ul>
       </div>
       <div>

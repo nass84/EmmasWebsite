@@ -296,6 +296,12 @@ h2.display, h1.display {
 .ticklist li svg { width: 20px; height: 20px; color: var(--blue); margin-top: 3px; }
 .ticklist li b { color: var(--navy); font-weight: 600; }
 
+/* ---------- Rates table ---------- */
+.rates { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; color: var(--muted); }
+.rates th { text-align: left; color: var(--navy); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; padding: 0 12px 10px 0; border-bottom: 2px solid var(--wash); }
+.rates td { padding: 14px 12px 14px 0; border-bottom: 1px solid var(--wash); }
+.rates td:last-child, .rates th:last-child { text-align: right; padding-right: 0; color: var(--navy); font-weight: 700; }
+
 /* ---------- Issues grid ---------- */
 .issues {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 8px;
@@ -558,3 +564,5 @@ footer ul a:hover { color: #fff; }
 @media (min-width: 960px) {
   .chips { flex-wrap: nowrap; }
 }
+
+.contact-details .q-card { padding: 24px 26px; }
