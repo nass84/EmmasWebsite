@@ -74,12 +74,13 @@
           <p class="eyebrow">Ways to reach me</p>
           <h2 class="display one-line">I&rsquo;d love to hear from you</h2>
 
-          <!-- Enquiry form: sent to hello@eobcounselling.co.uk via FormSubmit (formsubmit.co).
-               The first submission triggers a one-time activation email to that address. -->
-          <form class="enquiry" id="enquiry" action="https://formsubmit.co/hello@eobcounselling.co.uk" method="POST">
-            <input type="hidden" name="_subject" value="New enquiry from the EOB Counselling website">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <!-- Enquiry form: sent to hello@eobcounselling.co.uk via Web3Forms (web3forms.com).
+               The access key is a public form id, safe to keep in the page. -->
+          <form class="enquiry" id="enquiry" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="8db77eb5-c858-46ce-9934-2efc916a284e">
+            <input type="hidden" name="subject" value="New enquiry from the EOB Counselling website">
+            <input type="hidden" name="from_name" value="EOB Counselling website">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="field">
               <label for="name">Your name</label>
               <input type="text" id="name" name="name" autocomplete="name" required>
